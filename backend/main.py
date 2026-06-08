@@ -6,7 +6,7 @@ from backend.routers import users, houses, expenses, settlements
 
 logger = logging.getLogger(__name__)
 
-ALLOWED_ORIGINS = ["http://localhost:3000", "https://split-mate-lime.vercel.app"]
+ALLOWED_ORIGINS = ["http://localhost:3000", "https://splitmate-delta.vercel.app"]
 
 app = FastAPI(title="SplitMate API", version="1.0.0")
 
